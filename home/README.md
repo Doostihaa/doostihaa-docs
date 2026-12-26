@@ -20,6 +20,7 @@
 - [دانلود فیلم خاکسپاری The Burial 2023](posts/post-200029.md)
 - [دانلود فیلم نشانه های عشق Signs of Love 2022](posts/post-194111.md)
 - [دانلود انیمیشن Allahyar and the 100 Flowers of God 2023](posts/post-193574.md)
+- [دانلود سریال امن Safe 2018](posts/post-187959.md)
 - [دانلود سریال Lost in the Kunlun Mountains 2022](posts/post-180634.md)
 - [دانلود انیمیشن دیپا و آنوپ Deepa & Anoop 2022](posts/post-172963.md)
 - [دانلود فیلم چیره بر یاد همگان Jana Gana Mana 2022](posts/post-169596.md)
