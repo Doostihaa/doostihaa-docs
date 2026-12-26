@@ -2,5 +2,4 @@
 
 دسترسی سریع به آخرین مطالب و صفحات رسمی دوستی‌ها.
 
-- [دانلود انیمیشن دیپا و آنوپ Deepa & Anoop 2022](posts/post-172963.md)
-- [دانلود فیلم ماموریت: صلیب ۲ Mission: Cross 2 2026](posts/post-62782.md)
+- [دانلود سریال Lost in the Kunlun Mountains 2022](posts/post-180634.md)
