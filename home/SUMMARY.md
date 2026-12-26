@@ -1,6 +1,7 @@
 # Table of contents
 
 * [آرشیو دوستی‌ها](README.md)
+  * [دانلود فیلم برگزیدگان: سه پادشاه The Chosen: The Three Kings 2026](posts/post-258080.md)
   * [دانلود سریال ثمربخش Rewarding 2026](posts/post-258075.md)
   * [دانلود فیلم دوربین خانگی Homecam 2025](posts/post-258069.md)
   * [دانلود رئالیتی جادوی ذهن Magic of the Mind 2026](posts/post-258061.md)
