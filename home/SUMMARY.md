@@ -26,6 +26,7 @@
   * [دانلود انیمیشن کریسمس بیگانه Alien Xmas 2020](posts/post-133953.md)
   * [دانلود فیلم مرده با دوبله فارسی Dead 2020](posts/post-131809.md)
   * [دانلود مستند لیورپول: وعده کلوپ با روایت عادل فردوسی پور](posts/post-126480.md)
+  * [دانلود فیلم سرباز شبه Ghost Soldier 2026](posts/post-124949.md)
   * [دانلود مستند بزرگ ترین سرقت های تاریخ History’s Greatest Heists 2023](posts/post-122754.md)
   * [دانلود انیمیشن Kim Possible Movie: So the Drama 2005](posts/post-100384.md)
   * [دانلود فیلم فروشنده با کیفیت 1080p](posts/post-92288.md)
