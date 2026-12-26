@@ -4,6 +4,7 @@
 
 **دسته‌بندی‌های محبوب:** [فیلم دوبله فارسی](https://www.doostihaa.com/topics/dl-film/dubing-movies) | [فیلم خارجی جدید](https://www.doostihaa.com/topics/dl-film/subbed-films) | [سریال کره ای](https://www.doostihaa.com/topics/dl-series/k-dramas) | [انیمیشن و کارتون](https://www.doostihaa.com/topics/animation-cartoon)
 
+- [دانلود فیلم آدمکش ها The Assassin(s) 2026](posts/post-258095.md)
 - [دانلود فیلم تست بازیگری ۱۰۹ Audition 109 2025](posts/post-258083.md)
 - [دانلود فیلم برگزیدگان: سه پادشاه The Chosen: The Three Kings 2026](posts/post-258080.md)
 - [دانلود سریال ثمربخش Rewarding 2026](posts/post-258075.md)
