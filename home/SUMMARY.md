@@ -1,6 +1,7 @@
 # Table of contents
 
 * [آرشیو دوستی‌ها](README.md)
+  * [دانلود رئالیتی جادوی ذهن Magic of the Mind 2026](posts/post-258061.md)
   * [دانلود انیمیشن داوود David 2025](posts/post-245684.md)
   * [دانلود سریال چهار فصل The Four Seasons 2025](posts/post-234960.md)
   * [دانلود سریال تو هم انجامش می‌دادی You Would Do It Too 2023](posts/post-224758.md)
