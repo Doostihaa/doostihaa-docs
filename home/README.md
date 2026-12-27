@@ -4,6 +4,7 @@
 
 **دسته‌بندی‌های محبوب:** [فیلم دوبله فارسی](https://www.doostihaa.com/topics/dl-film/dubing-movies) | [فیلم خارجی جدید](https://www.doostihaa.com/topics/dl-film/subbed-films) | [سریال کره ای](https://www.doostihaa.com/topics/dl-series/k-dramas) | [انیمیشن و کارتون](https://www.doostihaa.com/topics/animation-cartoon)
 
+- [دانلود فیلم بایا جی Bhaiyya Ji 2024](posts/post-258159.md)
 - [دانلود مستند فراتر از جامعه Beyond Society 2026](posts/post-258139.md)
 - [دانلود فیلم آدمکش ها The Assassin(s) 2026](posts/post-258095.md)
 - [دانلود فیلم تست بازیگری ۱۰۹ Audition 109 2025](posts/post-258083.md)
@@ -53,4 +54,3 @@
 - [دانلود مستند زمان Time 2020](posts/post-140380.md)
 - [دانلود سریال وانداویژن WandaVision 2021](posts/post-136369.md)
 - [دانلود انیمیشن کریسمس بیگانه Alien Xmas 2020](posts/post-133953.md)
-- [دانلود فیلم مرده با دوبله فارسی Dead 2020](posts/post-131809.md)
