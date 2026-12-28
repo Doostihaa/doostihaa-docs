@@ -48,6 +48,7 @@
   * [دانلود کارتون همسایگان دنیل تایگر Daniel Tiger’s Neighborhood 2012](posts/post-153022.md)
   * [دانلود سریال وراثت Succession 2018-2023](posts/post-150623.md)
   * [دانلود فیلم گزارش آشویتس The Auschwitz Report 2021](posts/post-150227.md)
+  * [دانلود سریال لا بریا La Brea 2021-2024](posts/post-149465.md)
   * [دانلود مستند Flooded Tombs of the Nile 2021](posts/post-148494.md)
   * [دانلود مستند تبانی: کمدی فوتبال Fixed: A Football Comedy 2020](posts/post-140558.md)
   * [دانلود مستند زمان Time 2020](posts/post-140380.md)
