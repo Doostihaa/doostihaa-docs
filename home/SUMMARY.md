@@ -11,6 +11,7 @@
   * [دانلود سریال ثمربخش Rewarding 2026](posts/post-258075.md)
   * [دانلود فیلم دوربین خانگی Homecam 2025](posts/post-258069.md)
   * [دانلود رئالیتی جادوی ذهن Magic of the Mind 2026](posts/post-258061.md)
+  * [دانلود سریال لیدی The Lady 2025](posts/post-250626.md)
   * [دانلود سریال نگهبانان The Sentinels 2025](posts/post-248162.md)
   * [دانلود فیلم بزرگراه دزدان Thieves Highway 2025](posts/post-245816.md)
   * [دانلود انیمیشن داوود David 2025](posts/post-245684.md)
