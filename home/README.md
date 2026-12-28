@@ -20,6 +20,7 @@
 - [دانلود فیلم طنین پنهان Undertone 2025](posts/post-239657.md)
 - [دانلود فیلم جات Jaat 2025](posts/post-237807.md)
 - [دانلود سریال چهار فصل The Four Seasons 2025](posts/post-234960.md)
+- [دانلود فیلم نابینا Blind 2011](posts/post-233870.md)
 - [دانلود مستند David Blaine: Do Not Attempt 2025](posts/post-232901.md)
 - [دانلود سریال تو هم انجامش می‌دادی You Would Do It Too 2023](posts/post-224758.md)
 - [دانلود مستند Pep Guardiola: Chasing Perfection 2024](posts/post-221812.md)
@@ -53,4 +54,3 @@
 - [دانلود فیلم قلعه Fortress 2021](posts/post-154371.md)
 - [دانلود انیمیشن Five 5 More Sleeps ’til Christmas 2021](posts/post-153437.md)
 - [دانلود کارتون همسایگان دنیل تایگر Daniel Tiger’s Neighborhood 2012](posts/post-153022.md)
-- [دانلود سریال وراثت Succession 2018-2023](posts/post-150623.md)
