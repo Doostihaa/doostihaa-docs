@@ -44,6 +44,7 @@
 - [دانلود سریال امن Safe 2018](posts/post-187959.md)
 - [دانلود فیلم بازی تمام شد با کیفیت عالی Full HD](posts/post-184846.md)
 - [دانلود فیلم نارویک Narvik 2022](posts/post-184192.md)
+- [دانلود فیلم عروسی شاتگان Shotgun Wedding 2022](posts/post-184081.md)
 - [دانلود سریال جادوگران می‌فر Mayfair Witches 2023-2026](posts/post-182542.md)
 - [دانلود فیلم قطار ۱۵:۱۷ به مقصد پاریس The 15:17 to Paris 2018](posts/post-182119.md)
 - [دانلود سریال Lost in the Kunlun Mountains 2022](posts/post-180634.md)
@@ -53,4 +54,3 @@
 - [دانلود فیلم چند میگیری گریه کنی ۲ با کیفیت Full HD](posts/post-165318.md)
 - [دانلود سریال ددوود Deadwood 2004-2006](posts/post-164003.md)
 - [دانلود انیمه رتبه بندی پادشاهان Ranking of Kings 2021](posts/post-160610.md)
-- [دانلود سریال داجر Dodger 2022](posts/post-158785.md)
