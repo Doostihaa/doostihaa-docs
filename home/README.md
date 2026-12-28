@@ -4,6 +4,7 @@
 
 **دسته‌بندی‌های محبوب:** [فیلم دوبله فارسی](https://www.doostihaa.com/topics/dl-film/dubing-movies) | [فیلم خارجی جدید](https://www.doostihaa.com/topics/dl-film/subbed-films) | [سریال کره ای](https://www.doostihaa.com/topics/dl-series/k-dramas) | [انیمیشن و کارتون](https://www.doostihaa.com/topics/animation-cartoon)
 
+- [دانلود فیلم بازی‌های مرگبار ۶ The Hunger Games 6 (2026)](posts/post-258192.md)
 - [دانلود فیلم گوندال Gondhal 2025](posts/post-258185.md)
 - [دانلود فیلم بایا جی Bhaiyya Ji 2024](posts/post-258159.md)
 - [دانلود سریال لیلا: زندگی عشق عدالت Leyla: Life Love Justice 2024](posts/post-258154.md)
@@ -53,4 +54,3 @@
 - [دانلود انیمه رتبه بندی پادشاهان Ranking of Kings 2021](posts/post-160610.md)
 - [دانلود سریال داجر Dodger 2022](posts/post-158785.md)
 - [دانلود سریال سم خوب Good Sam 2022](posts/post-155932.md)
-- [دانلود انیمیشن ام اف کی زد MFKZ 2017](posts/post-155282.md)
