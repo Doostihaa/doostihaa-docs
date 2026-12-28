@@ -63,6 +63,7 @@
   * [دانلود فیلم حفار Digger 2026](posts/post-127402.md)
   * [دانلود مستند لیورپول: وعده کلوپ با روایت عادل فردوسی پور](posts/post-126480.md)
   * [دانلود فیلم سرباز شبه Ghost Soldier 2026](posts/post-124949.md)
+  * [دانلود انیمیشن Marvel Rising: Playing with Fire 2019](posts/post-122891.md)
   * [دانلود مستند بزرگ ترین سرقت های تاریخ History’s Greatest Heists 2023](posts/post-122754.md)
   * [دانلود فیلم همسفر The Travel Companion 2025](posts/post-121923.md)
   * [دانلود فیلم هندی سکسکه با دوبله فارسی Hichki 2018](posts/post-105880.md)
