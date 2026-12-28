@@ -55,6 +55,7 @@
   * [دانلود مستند تبانی: کمدی فوتبال Fixed: A Football Comedy 2020](posts/post-140558.md)
   * [دانلود مستند زمان Time 2020](posts/post-140380.md)
   * [دانلود سریال وانداویژن WandaVision 2021](posts/post-136369.md)
+  * [دانلود فیلم افسانه بارون توآ The Legend of Baron To’a 2020](posts/post-136302.md)
   * [دانلود انیمیشن کریسمس بیگانه Alien Xmas 2020](posts/post-133953.md)
   * [دانلود فیلم مرده با دوبله فارسی Dead 2020](posts/post-131809.md)
   * [دانلود انیمیشن لگو وان پیس LEGO One Piece 2026](posts/post-128677.md)
