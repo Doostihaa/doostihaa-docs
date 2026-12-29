@@ -63,6 +63,7 @@
   * [دانلود فیلم قلعه Fortress 2021](posts/post-154371.md)
   * [دانلود انیمیشن Five 5 More Sleeps ’til Christmas 2021](posts/post-153437.md)
   * [دانلود کارتون همسایگان دنیل تایگر Daniel Tiger’s Neighborhood 2012](posts/post-153022.md)
+  * [دانلود سریال آمستردام جدید New Amsterdam 2018-2022](posts/post-151074.md)
   * [دانلود سریال وراثت Succession 2018-2023](posts/post-150623.md)
   * [دانلود فیلم گزارش آشویتس The Auschwitz Report 2021](posts/post-150227.md)
   * [دانلود سریال لا بریا La Brea 2021-2024](posts/post-149465.md)
