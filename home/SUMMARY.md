@@ -23,6 +23,7 @@
   * [دانلود سریال چهار فصل The Four Seasons 2025](posts/post-234960.md)
   * [دانلود فیلم نابینا Blind 2011](posts/post-233870.md)
   * [دانلود مستند David Blaine: Do Not Attempt 2025](posts/post-232901.md)
+  * [دانلود سریال اوریکا Ourika 2024](posts/post-227864.md)
   * [دانلود سریال تو هم انجامش می‌دادی You Would Do It Too 2023](posts/post-224758.md)
   * [دانلود مستند Pep Guardiola: Chasing Perfection 2024](posts/post-221812.md)
   * [دانلود فیلم آواز تهران با کیفیت عالی Full HD](posts/post-221788.md)
