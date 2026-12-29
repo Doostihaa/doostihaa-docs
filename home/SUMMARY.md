@@ -49,6 +49,7 @@
   * [دانلود فیلم قطار ۱۵:۱۷ به مقصد پاریس The 15:17 to Paris 2018](posts/post-182119.md)
   * [دانلود سریال Lost in the Kunlun Mountains 2022](posts/post-180634.md)
   * [دانلود سریال عشق اول First Love 2022](posts/post-179860.md)
+  * [دانلود انیمیشن اژدهای پدرم My Father’s Dragon 2022](posts/post-178453.md)
   * [دانلود انیمیشن دیپا و آنوپ Deepa & Anoop 2022](posts/post-172963.md)
   * [دانلود فیلم چیره بر یاد همگان Jana Gana Mana 2022](posts/post-169596.md)
   * [دانلود سریال پرواز پرنده As the Crow Flies 2022](posts/post-168337.md)
