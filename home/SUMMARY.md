@@ -80,6 +80,7 @@
   * [دانلود فیلم افسانه بارون توآ The Legend of Baron To’a 2020](posts/post-136302.md)
   * [دانلود فیلم هندی Choked: Paisa Bolta Hai 2020](posts/post-134958.md)
   * [دانلود انیمیشن کریسمس بیگانه Alien Xmas 2020](posts/post-133953.md)
+  * [دانلود فیلم پاکسازی: سال انتخابات The Purge: Election Year 2016](posts/post-132728.md)
   * [دانلود فیلم مرده با دوبله فارسی Dead 2020](posts/post-131809.md)
   * [دانلود انیمیشن لگو وان پیس LEGO One Piece 2026](posts/post-128677.md)
   * [دانلود فیلم حفار Digger 2026](posts/post-127402.md)
