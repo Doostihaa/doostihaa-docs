@@ -16,6 +16,7 @@
 - [دانلود فیلم دوربین خانگی Homecam 2025](posts/post-258069.md)
 - [دانلود رئالیتی جادوی ذهن Magic of the Mind 2026](posts/post-258061.md)
 - [دانلود سریال لیدی The Lady 2025](posts/post-250626.md)
+- [دانلود انیمیشن The Girl Who Cried Pearls 2025](posts/post-249419.md)
 - [دانلود سریال نگهبانان The Sentinels 2025](posts/post-248162.md)
 - [دانلود فیلم بزرگراه دزدان Thieves Highway 2025](posts/post-245816.md)
 - [دانلود انیمیشن داوود David 2025](posts/post-245684.md)
@@ -53,4 +54,3 @@
 - [دانلود سریال جادوگران می‌فر Mayfair Witches 2023-2026](posts/post-182542.md)
 - [دانلود فیلم قطار ۱۵:۱۷ به مقصد پاریس The 15:17 to Paris 2018](posts/post-182119.md)
 - [دانلود سریال Lost in the Kunlun Mountains 2022](posts/post-180634.md)
-- [دانلود انیمیشن قطار خرطومی Trunk Train 2022](posts/post-180165.md)
