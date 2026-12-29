@@ -92,6 +92,7 @@
   * [دانلود مستند پانداها با دوبله فارسی Pandas 2018](posts/post-114729.md)
   * [دانلود فیلم هندی سکسکه با دوبله فارسی Hichki 2018](posts/post-105880.md)
   * [دانلود انیمیشن Kim Possible Movie: So the Drama 2005](posts/post-100384.md)
+  * [دانلود انیمیشن باربی: جادوی دلفین Barbie: Dolphin Magic 2017](posts/post-99931.md)
   * [دانلود دوبله فارسی مستند Deadly 60 TV Series 2009](posts/post-98757.md)
   * [دانلود انیمیشن باربی و دریاچه قو Barbie of Swan Lake 2003](posts/post-98732.md)
   * [دانلود انیمیشن Resident Evil: Vendetta 2017](posts/post-98158.md)
