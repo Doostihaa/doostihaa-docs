@@ -34,6 +34,7 @@
   * [دانلود سریال اوریکا Ourika 2024](posts/post-227864.md)
   * [دانلود فیلم سریع باش Get Fast 2024](posts/post-225529.md)
   * [دانلود سریال تو هم انجامش می‌دادی You Would Do It Too 2023](posts/post-224758.md)
+  * [دانلود فیلم The Yin-Yang Master Zero 2024](posts/post-224175.md)
   * [دانلود مستند Pep Guardiola: Chasing Perfection 2024](posts/post-221812.md)
   * [دانلود فیلم آواز تهران با کیفیت عالی Full HD](posts/post-221788.md)
   * [دانلود مستند Alexander: The Making of a God 2024](posts/post-218851.md)
