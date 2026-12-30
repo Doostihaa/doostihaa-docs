@@ -82,6 +82,7 @@
   * [دانلود سریال لا بریا La Brea 2021-2024](posts/post-149465.md)
   * [دانلود مستند Flooded Tombs of the Nile 2021](posts/post-148494.md)
   * [دانلود سریال Gortimer Gibbon’s Life on Normal Street 2014](posts/post-147862.md)
+  * [دانلود انیمیشن بچه رئیس: تجارت خانوادگی The Boss Baby 2 2021](posts/post-144745.md)
   * [دانلود مستند تبانی: کمدی فوتبال Fixed: A Football Comedy 2020](posts/post-140558.md)
   * [دانلود مستند زمان Time 2020](posts/post-140380.md)
   * [دانلود سریال وانداویژن WandaVision 2021](posts/post-136369.md)
