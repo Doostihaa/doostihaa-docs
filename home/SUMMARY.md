@@ -68,6 +68,7 @@
   * [دانلود انیمیشن اژدهای پدرم My Father’s Dragon 2022](posts/post-178453.md)
   * [دانلود فیلم تنها می جنگیم Alone We Fight 2018](posts/post-177496.md)
   * [دانلود فیلم روزالین Rosaline 2022](posts/post-176248.md)
+  * [دانلود سریال قاشق طلایی The Golden Spoon 2022](posts/post-174925.md)
   * [دانلود انیمیشن سانتیاگو اهل دریاها Santiago of the Seas 2020](posts/post-173250.md)
   * [دانلود انیمیشن دیپا و آنوپ Deepa & Anoop 2022](posts/post-172963.md)
   * [دانلود فیلم چیره بر یاد همگان Jana Gana Mana 2022](posts/post-169596.md)
