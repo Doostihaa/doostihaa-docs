@@ -92,6 +92,7 @@
   * [دانلود انیمیشن بچه رئیس: تجارت خانوادگی The Boss Baby 2 2021](posts/post-144745.md)
   * [دانلود مستند تبانی: کمدی فوتبال Fixed: A Football Comedy 2020](posts/post-140558.md)
   * [دانلود مستند زمان Time 2020](posts/post-140380.md)
+  * [دانلود سریال فراطبیعی با دوبله فارسی Paranormal 2020](posts/post-139207.md)
   * [دانلود سریال وانداویژن WandaVision 2021](posts/post-136369.md)
   * [دانلود فیلم افسانه بارون توآ The Legend of Baron To’a 2020](posts/post-136302.md)
   * [دانلود فیلم هندی Choked: Paisa Bolta Hai 2020](posts/post-134958.md)
