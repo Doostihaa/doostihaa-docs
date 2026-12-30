@@ -60,6 +60,7 @@
   * [دانلود انیمیشن قطار خرطومی Trunk Train 2022](posts/post-180165.md)
   * [دانلود سریال عشق اول First Love 2022](posts/post-179860.md)
   * [دانلود انیمیشن اژدهای پدرم My Father’s Dragon 2022](posts/post-178453.md)
+  * [دانلود فیلم تنها می جنگیم Alone We Fight 2018](posts/post-177496.md)
   * [دانلود فیلم روزالین Rosaline 2022](posts/post-176248.md)
   * [دانلود انیمیشن سانتیاگو اهل دریاها Santiago of the Seas 2020](posts/post-173250.md)
   * [دانلود انیمیشن دیپا و آنوپ Deepa & Anoop 2022](posts/post-172963.md)
