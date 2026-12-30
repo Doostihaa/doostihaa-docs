@@ -4,6 +4,7 @@
 
 **دسته‌بندی‌های محبوب:** [فیلم دوبله فارسی](https://www.doostihaa.com/topics/dl-film/dubing-movies) | [فیلم خارجی جدید](https://www.doostihaa.com/topics/dl-film/subbed-films) | [سریال کره ای](https://www.doostihaa.com/topics/dl-series/k-dramas) | [انیمیشن و کارتون](https://www.doostihaa.com/topics/animation-cartoon)
 
+- [دانلود انیمیشن پرندگان خشمگین ۳ The Angry Birds Movie 3 2026](posts/post-258290.md)
 - [دانلود انیمیشن All Wishes Come True! 2026](posts/post-258273.md)
 - [دانلود فیلم عروس خانواده فاکر Focker In-Law 2026](posts/post-258262.md)
 - [دانلود فیلم بازی‌های مرگبار ۶ The Hunger Games 6 (2026)](posts/post-258192.md)
@@ -53,4 +54,3 @@
 - [دانلود مستند Yellow Door: ’90s Lo-fi Film Club 2023](posts/post-203775.md)
 - [دانلود سریال خواهران اسپنسر The Spencer Sisters 2023](posts/post-203026.md)
 - [دانلود فیلم خاکسپاری The Burial 2023](posts/post-200029.md)
-- [دانلود مستند Never-Ending Man: Hayao Miyazaki 2016](posts/post-198337.md)
