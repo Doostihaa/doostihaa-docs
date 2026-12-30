@@ -65,6 +65,7 @@
   * [دانلود انیمیشن دیپا و آنوپ Deepa & Anoop 2022](posts/post-172963.md)
   * [دانلود فیلم چیره بر یاد همگان Jana Gana Mana 2022](posts/post-169596.md)
   * [دانلود سریال پرواز پرنده As the Crow Flies 2022](posts/post-168337.md)
+  * [دانلود انیمیشن My Little Pony: Make Your Mark 2022](posts/post-166460.md)
   * [دانلود فیلم چند میگیری گریه کنی ۲ با کیفیت Full HD](posts/post-165318.md)
   * [دانلود سریال ددوود Deadwood 2004-2006](posts/post-164003.md)
   * [دانلود انیمه رتبه بندی پادشاهان Ranking of Kings 2021](posts/post-160610.md)
