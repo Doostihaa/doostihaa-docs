@@ -31,6 +31,7 @@
 - [دانلود فیلم جهان خواهد لرزید The World Will Tremble 2025](posts/post-233280.md)
 - [دانلود مستند David Blaine: Do Not Attempt 2025](posts/post-232901.md)
 - [دانلود سریال اوریکا Ourika 2024](posts/post-227864.md)
+- [دانلود فیلم سریع باش Get Fast 2024](posts/post-225529.md)
 - [دانلود سریال تو هم انجامش می‌دادی You Would Do It Too 2023](posts/post-224758.md)
 - [دانلود مستند Pep Guardiola: Chasing Perfection 2024](posts/post-221812.md)
 - [دانلود فیلم آواز تهران با کیفیت عالی Full HD](posts/post-221788.md)
@@ -53,4 +54,3 @@
 - [دانلود مستند McGregor Forever 2023](posts/post-191855.md)
 - [دانلود سریال امن Safe 2018](posts/post-187959.md)
 - [دانلود فیلم بازی تمام شد با کیفیت عالی Full HD](posts/post-184846.md)
-- [دانلود فیلم نارویک Narvik 2022](posts/post-184192.md)
