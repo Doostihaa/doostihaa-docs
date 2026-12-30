@@ -4,6 +4,7 @@
 
 **دسته‌بندی‌های محبوب:** [فیلم دوبله فارسی](https://www.doostihaa.com/topics/dl-film/dubing-movies) | [فیلم خارجی جدید](https://www.doostihaa.com/topics/dl-film/subbed-films) | [سریال کره ای](https://www.doostihaa.com/topics/dl-series/k-dramas) | [انیمیشن و کارتون](https://www.doostihaa.com/topics/animation-cartoon)
 
+- [دانلود انیمیشن All Wishes Come True! 2026](posts/post-258273.md)
 - [دانلود فیلم عروس خانواده فاکر Focker In-Law 2026](posts/post-258262.md)
 - [دانلود فیلم بازی‌های مرگبار ۶ The Hunger Games 6 (2026)](posts/post-258192.md)
 - [دانلود فیلم گوندال Gondhal 2025](posts/post-258185.md)
@@ -53,4 +54,3 @@
 - [دانلود مستند Never-Ending Man: Hayao Miyazaki 2016](posts/post-198337.md)
 - [دانلود فیلم نشانه های عشق Signs of Love 2022](posts/post-194111.md)
 - [دانلود انیمیشن Allahyar and the 100 Flowers of God 2023](posts/post-193574.md)
-- [دانلود مستند McGregor Forever 2023](posts/post-191855.md)
