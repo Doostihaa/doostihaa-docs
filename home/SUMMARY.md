@@ -123,6 +123,7 @@
   * [دانلود انیمیشن باربی و دریاچه قو Barbie of Swan Lake 2003](posts/post-98732.md)
   * [دانلود انیمیشن Resident Evil: Vendetta 2017](posts/post-98158.md)
   * [دانلود فیلم فروشنده با کیفیت 1080p](posts/post-92288.md)
+  * [دانلود دوبله فارسی انیمیشن Arthur and the Revenge of Maltazard 2009](posts/post-85147.md)
   * [دانلود فیلم نهنگ عنبر با کیفیت عالی](posts/post-81883.md)
   * [دانلود فیلم در دنیای تو ساعت چند است؟ با کیفیت عالی](posts/post-80816.md)
   * [دانلود فیلم رخ دیوانه با کیفیت عالی](posts/post-80551.md)
