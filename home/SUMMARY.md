@@ -1,6 +1,7 @@
 # Table of contents
 
 * [آرشیو دوستی‌ها](README.md)
+  * [دانلود به پیش و به پهلو Onwards and Sideways 2026](posts/post-258349.md)
   * [دانلود فیلم مینوتور Minotaur 2026](posts/post-258343.md)
   * [دانلود سریال آن روز The Day 2026-2027](posts/post-258333.md)
   * [دانلود فیلم خلیفه Khalifa 2026](posts/post-258325.md)
