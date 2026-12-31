@@ -107,6 +107,7 @@
   * [دانلود مستند Earth at Night in Color 2020](posts/post-136439.md)
   * [دانلود سریال وانداویژن WandaVision 2021](posts/post-136369.md)
   * [دانلود فیلم افسانه بارون توآ The Legend of Baron To’a 2020](posts/post-136302.md)
+  * [دانلود انیمیشن بتمن: روح اژدها Batman: Soul of the Dragon 2021](posts/post-136174.md)
   * [دانلود فیلم هندی Choked: Paisa Bolta Hai 2020](posts/post-134958.md)
   * [دانلود انیمیشن کریسمس بیگانه Alien Xmas 2020](posts/post-133953.md)
   * [دانلود فیلم پاکسازی: سال انتخابات The Purge: Election Year 2016](posts/post-132728.md)
