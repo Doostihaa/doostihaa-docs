@@ -4,6 +4,7 @@
 
 **دسته‌بندی‌های محبوب:** [فیلم دوبله فارسی](https://www.doostihaa.com/topics/dl-film/dubing-movies) | [فیلم خارجی جدید](https://www.doostihaa.com/topics/dl-film/subbed-films) | [سریال کره ای](https://www.doostihaa.com/topics/dl-series/k-dramas) | [انیمیشن و کارتون](https://www.doostihaa.com/topics/animation-cartoon)
 
+- [دانلود سریال آن روز The Day 2026-2027](posts/post-258333.md)
 - [دانلود فیلم خلیفه Khalifa 2026](posts/post-258325.md)
 - [دانلود فیلم کریپتو Crypto 2026](posts/post-258317.md)
 - [دانلود فیلم مرا به خانه ببر Take Me Home 2026](posts/post-258311.md)
@@ -53,4 +54,3 @@
 - [دانلود فیلم جای خالی خدا با کیفیت عالی Full HD](posts/post-217146.md)
 - [دانلود مستند فرشته های آبی The Blue Angels 2024](posts/post-216703.md)
 - [دانلود انیمیشن Mini World: Powers Awaken 2022](posts/post-216243.md)
-- [دانلود سریال Belgravia: The Next Chapter 2024](posts/post-213438.md)
