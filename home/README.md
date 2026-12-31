@@ -4,6 +4,7 @@
 
 **دسته‌بندی‌های محبوب:** [فیلم دوبله فارسی](https://www.doostihaa.com/topics/dl-film/dubing-movies) | [فیلم خارجی جدید](https://www.doostihaa.com/topics/dl-film/subbed-films) | [سریال کره ای](https://www.doostihaa.com/topics/dl-series/k-dramas) | [انیمیشن و کارتون](https://www.doostihaa.com/topics/animation-cartoon)
 
+- [دانلود فیلم خلیفه Khalifa 2026](posts/post-258325.md)
 - [دانلود فیلم کریپتو Crypto 2026](posts/post-258317.md)
 - [دانلود فیلم مرا به خانه ببر Take Me Home 2026](posts/post-258311.md)
 - [دانلود مستند In the Company of Wolves: An American Journey 2026](posts/post-258305.md)
@@ -53,4 +54,3 @@
 - [دانلود مستند یا ضامن آهو با کیفیت عالی Full HD](posts/post-211940.md)
 - [دانلود فیلم دلال بیمه The Rainmaker 1997](posts/post-211589.md)
 - [دانلود کارتون Puffin Rock and the New Friends 2023](posts/post-207837.md)
-- [دانلود انیمیشن Diary of a Wimpy Kid Christmas 2023](posts/post-205386.md)
