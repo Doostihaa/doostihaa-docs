@@ -148,6 +148,7 @@
   * [دانلود انیمیشن Alpha And Omega 3 The Great Wolf Games 2014](posts/post-61146.md)
   * [دانلود انیمیشن Cloudy with a Chance of Meatballs 2 2013](posts/post-59159.md)
   * [دانلود فیلم دست های خالی با کیفیت عالی](posts/post-56688.md)
+  * [دانلود دوبله فارسی مستند بیوگرافی استیو جابز Jobs 2013](posts/post-53491.md)
   * [دانلود سریال میل به جنایت A Taste for Murder 2026](posts/post-47116.md)
   * [دانلود کارتون بابا لنگ دراز زبان اصلی و بدون سانسور](posts/post-43965.md)
   * [دانلود سریال در قاب In the Frame 2026](posts/post-36349.md)
