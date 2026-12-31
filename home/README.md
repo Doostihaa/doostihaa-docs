@@ -4,6 +4,7 @@
 
 **دسته‌بندی‌های محبوب:** [فیلم دوبله فارسی](https://www.doostihaa.com/topics/dl-film/dubing-movies) | [فیلم خارجی جدید](https://www.doostihaa.com/topics/dl-film/subbed-films) | [سریال کره ای](https://www.doostihaa.com/topics/dl-series/k-dramas) | [انیمیشن و کارتون](https://www.doostihaa.com/topics/animation-cartoon)
 
+- [دانلود مستند In the Company of Wolves: An American Journey 2026](posts/post-258305.md)
 - [دانلود انیمیشن پرندگان خشمگین ۳ The Angry Birds Movie 3 2026](posts/post-258290.md)
 - [دانلود انیمیشن All Wishes Come True! 2026](posts/post-258273.md)
 - [دانلود فیلم عروس خانواده فاکر Focker In-Law 2026](posts/post-258262.md)
@@ -53,4 +54,3 @@
 - [دانلود انیمیشن Diary of a Wimpy Kid Christmas 2023](posts/post-205386.md)
 - [دانلود انیمیشن The Bad Guys: A Very Bad Holiday 2023](posts/post-205284.md)
 - [دانلود مستند Yellow Door: ’90s Lo-fi Film Club 2023](posts/post-203775.md)
-- [دانلود سریال خواهران اسپنسر The Spencer Sisters 2023](posts/post-203026.md)
