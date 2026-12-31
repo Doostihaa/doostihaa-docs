@@ -116,6 +116,7 @@
   * [دانلود فیلم پاکسازی: سال انتخابات The Purge: Election Year 2016](posts/post-132728.md)
   * [دانلود فیلم مرده با دوبله فارسی Dead 2020](posts/post-131809.md)
   * [دانلود انیمیشن لگو وان پیس LEGO One Piece 2026](posts/post-128677.md)
+  * [دانلود فیلم کاناکاراجوی کره ای Korean Kanakaraju 2026](posts/post-127595.md)
   * [دانلود فیلم حفار Digger 2026](posts/post-127402.md)
   * [دانلود مستند لیورپول: وعده کلوپ با روایت عادل فردوسی پور](posts/post-126480.md)
   * [دانلود فیلم سرباز شبه Ghost Soldier 2026](posts/post-124949.md)
