@@ -67,6 +67,7 @@
   * [دانلود فیلم عروسی شاتگان Shotgun Wedding 2022](posts/post-184081.md)
   * [دانلود فیلم شوالیه Chevalier 2022](posts/post-183627.md)
   * [دانلود سریال جادوگران می‌فر Mayfair Witches 2023-2026](posts/post-182542.md)
+  * [دانلود مستند Derek DelGaudio’s In & of Itself 2020](posts/post-182377.md)
   * [دانلود فیلم قطار ۱۵:۱۷ به مقصد پاریس The 15:17 to Paris 2018](posts/post-182119.md)
   * [دانلود سریال Lost in the Kunlun Mountains 2022](posts/post-180634.md)
   * [دانلود انیمیشن قطار خرطومی Trunk Train 2022](posts/post-180165.md)
