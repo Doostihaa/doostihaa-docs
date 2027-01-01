@@ -113,6 +113,7 @@
   * [دانلود انیمیشن Five 5 More Sleeps ’til Christmas 2021](posts/post-153437.md)
   * [دانلود انیمیشن Madagascar: A Little Wild Holiday Goose Chase 2021](posts/post-153351.md)
   * [دانلود کارتون همسایگان دنیل تایگر Daniel Tiger’s Neighborhood 2012](posts/post-153022.md)
+  * [دانلود انیمیشن He-Man and the Masters of the Universe 2021](posts/post-151662.md)
   * [دانلود سریال آمستردام جدید New Amsterdam 2018-2022](posts/post-151074.md)
   * [دانلود سریال وراثت Succession 2018-2023](posts/post-150623.md)
   * [دانلود فیلم گزارش آشویتس The Auschwitz Report 2021](posts/post-150227.md)
