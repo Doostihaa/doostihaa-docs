@@ -79,6 +79,7 @@
   * [دانلود فیلم گرن توریسمو Gran Turismo 2023](posts/post-191409.md)
   * [دانلود انیمیشن سلام کایلان Ni Hao, Kai-Lan 2007-2011](posts/post-188701.md)
   * [دانلود سریال امن Safe 2018](posts/post-187959.md)
+  * [دانلود فیلم سیاه شدن The Blackening 2022](posts/post-186564.md)
   * [دانلود فیلم بازی تمام شد با کیفیت عالی Full HD](posts/post-184846.md)
   * [دانلود فیلم نارویک Narvik 2022](posts/post-184192.md)
   * [دانلود فیلم عروسی شاتگان Shotgun Wedding 2022](posts/post-184081.md)
