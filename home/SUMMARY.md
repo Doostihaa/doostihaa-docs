@@ -32,6 +32,7 @@
   * [دانلود فیلم کانی مانگا با کیفیت عالی](posts/post-244382.md)
   * [دانلود مستند Cocaine Air: Smugglers at 30,000 Ft. 2025](posts/post-240954.md)
   * [دانلود فیلم طنین پنهان Undertone 2025](posts/post-239657.md)
+  * [دانلود فیلم خوب، بد، زشت Good Bad Ugly 2025](posts/post-238843.md)
   * [دانلود فیلم جات Jaat 2025](posts/post-237807.md)
   * [دانلود انیمه گمشده در نور ستاره‌ها Lost in Starlight 2025](posts/post-236577.md)
   * [دانلود فیلم آمریکانا Americana 2023](posts/post-236437.md)
