@@ -4,6 +4,7 @@
 
 **دسته‌بندی‌های محبوب:** [فیلم دوبله فارسی](https://www.doostihaa.com/topics/dl-film/dubing-movies) | [فیلم خارجی جدید](https://www.doostihaa.com/topics/dl-film/subbed-films) | [سریال کره ای](https://www.doostihaa.com/topics/dl-series/k-dramas) | [انیمیشن و کارتون](https://www.doostihaa.com/topics/animation-cartoon)
 
+- [دانلود سریال دوقلو The Twin 2027](posts/post-258415.md)
 - [دانلود به پیش و به پهلو Onwards and Sideways 2026](posts/post-258349.md)
 - [دانلود فیلم مینوتور Minotaur 2026](posts/post-258343.md)
 - [دانلود فیلم موش Mouse 2026](posts/post-258338.md)
@@ -53,4 +54,3 @@
 - [دانلود سریال تو هم انجامش می‌دادی You Would Do It Too 2023](posts/post-224758.md)
 - [دانلود فیلم The Yin-Yang Master Zero 2024](posts/post-224175.md)
 - [دانلود سریال غارتگران Lootere 2024](posts/post-223801.md)
-- [دانلود مستند Pep Guardiola: Chasing Perfection 2024](posts/post-221812.md)
