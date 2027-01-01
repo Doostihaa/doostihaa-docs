@@ -74,6 +74,7 @@
   * [دانلود فیلم خاکسپاری The Burial 2023](posts/post-200029.md)
   * [دانلود سریال The Woman in the Wall 2023](posts/post-199504.md)
   * [دانلود مستند Never-Ending Man: Hayao Miyazaki 2016](posts/post-198337.md)
+  * [دانلود سریال Mendirman Jaloliddin 2021-2023](posts/post-197797.md)
   * [دانلود فیلم نشانه های عشق Signs of Love 2022](posts/post-194111.md)
   * [دانلود انیمیشن Allahyar and the 100 Flowers of God 2023](posts/post-193574.md)
   * [دانلود مستند McGregor Forever 2023](posts/post-191855.md)
