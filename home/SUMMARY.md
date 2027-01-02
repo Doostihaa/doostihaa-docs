@@ -156,6 +156,7 @@
   * [دانلود مستند پانداها با دوبله فارسی Pandas 2018](posts/post-114729.md)
   * [دانلود فیلم لازانیا با کیفیت Full HD](posts/post-111710.md)
   * [دانلود فیلم هندی سکسکه با دوبله فارسی Hichki 2018](posts/post-105880.md)
+  * [دانلود کارتون پرنسس قو: اسرار سلطنتی ۲۰۱۸ با دوبله فارسی](posts/post-105142.md)
   * [دانلود فیلم قطار بوسان با دوبله فارسی Train to Busan 2016](posts/post-101780.md)
   * [دانلود انیمیشن Kim Possible Movie: So the Drama 2005](posts/post-100384.md)
   * [دانلود انیمیشن باربی: جادوی دلفین Barbie: Dolphin Magic 2017](posts/post-99931.md)
